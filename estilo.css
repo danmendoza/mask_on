@@ -1,0 +1,88 @@
+body{
+  background-color: #F7DC6F;
+}
+
+canvas{
+   border:1px solid black;
+   background-image: url(https://mural.uv.es/damenca/64x64-Fix/fondomerca.png);
+   background-repeat: no-repeat, repeat;
+}
+
+.grid-container {
+  display: grid;
+  grid-row-gap: 20px;
+  grid-template-columns: auto auto auto;
+  background-color: black;
+  padding: 15px;
+  border-radius: 15px;
+  grid-gap: 10px;
+}
+
+.grid-container-botones{
+  display: grid;
+  background-color: black;
+  padding: 15px;
+  border-radius: 15px;
+  grid-column-start: 1;  
+  grid-column-end:4;
+  grid-row-end:4;
+}
+
+.grid-item {
+  background-color:#3498DB ;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  padding: 30px;
+  font-size: 30px;
+  text-align: center;
+  border-radius: 20px;
+}
+.grid-item-botones{
+  background-color:#1B4F72 ;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  border-radius: 20px;
+  border: 1px solid #F1F815 ;
+}
+.item1 {
+  grid-column-start:1;
+  grid-column-end:3;
+  grid-row-end: 2;
+}
+.item2{
+  grid-column-start: 1
+  grid-column-end:2;
+  grid-row-end: 3;
+}
+.item3{
+  grid-column-start: 3
+  grid-column-end:4;
+  grid-row-end: 3;
+}
+.item4{
+  grid-column-start: 1;
+  grid-column-end:3;
+  grid-row-end: 4;
+
+}
+
+.black_back{
+  background-color: black;
+}
+.nobackground:hover{
+  
+
+}
+
+a{
+  text-decoration: none;
+
+}
+
+img.insta{
+  transition: 1s linear;
+}
+img.insta:hover{
+  transform:rotate(270deg);
+}

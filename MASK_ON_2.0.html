@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MASK ON!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body onload="startGame()">
+
+<div class="grid-container">
+    
+    <div class="grid-item-botones">
+        <div class="grid-container-botones">
+            <div class="item1">
+                <button class="black_back" onmousedown="moveup()" onmouseup="clearmove()" onmouseleave="clearmove()" ontouchstart="moveup()"><img src="https://mural.uv.es/damenca/64x64-Fix/flechas/flecha_up.png"></button><br><br>
+            </div>
+
+            <div class="item2">
+                <button class="black_back" onmousedown="moveleft()" onmouseup="clearmove()" onmouseleave="clearmove()" ontouchstart="moveleft()"><img src="https://mural.uv.es/damenca/64x64-Fix/flechas/flecha_left.png"></button>
+            </div>
+
+            <div class="item3">
+                <button class="black_back" onmousedown="moveright()" onmouseup="clearmove()" onmouseleave="clearmove()" ontouchstart="moveright()"><img src="https://mural.uv.es/damenca/64x64-Fix/flechas/flecha_right.png"></button><br><br>
+            </div>
+
+            
+
+            <div class="item4">
+                <button class="black_back" onmousedown="movedown()" onmouseup="clearmove()" onmouseleave="clearmove()" ontouchstart="movedown()"><img src="https://mural.uv.es/damenca/64x64-Fix/flechas/flecha_down.png"></button>
+            </div>
+        </div>
+    </div>
+    <div class="grid-item" id="lienzo">
+    </div>
+    <div class="grid-item">
+    </div>
+
+    <div class="grid-item">
+       
+        <br><br><br>
+        
+   
+        <button id="restart" onmouseup="startGame()" class="black_back"><img src="https://mural.uv.es/damenca/64x64-Fix/restart.png" ></button>
+        
+        <br>
+
+    </div>
+
+    <div class="grid-item"><a href="https://www.linkedin.com/in/daniel-mendoza-profile/"><img src="https://mural.uv.es/damenca/64x64-Fix/insta.png" class="insta" alt="Daniel Mendoza" >
+        <br><img src="https://mural.uv.es/damenca/64x64-Fix/instapixel.png"></a></div>
+
+    <div class="grid-item">
+
+    </div>
+
+</div>
+
+<!-- Import external JS -->
+<script src="juego.js"></script>
+
+</body>
+
+</html>
